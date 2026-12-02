@@ -26,12 +26,8 @@ nameEl.style.position = "relative";
 
 let i = 0;
 fullName.split(" ").forEach((word, w) => {
-  if (w > 0) {
-    const space = document.createElement("span");
-    space.className = "space";
-    space.setAttribute("aria-hidden", "true");
-    nameEl.appendChild(space);
-  }
+  // A real space character, so selecting the name highlights it as one block
+  if (w > 0) nameEl.appendChild(document.createTextNode(" "));
   const wordSpan = document.createElement("span");
   wordSpan.style.whiteSpace = "nowrap";
   wordSpan.setAttribute("aria-hidden", "true");

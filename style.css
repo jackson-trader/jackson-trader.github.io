@@ -1,6 +1,5 @@
 /* =========================================================
    Theme colors
-   Change --accent here to recolor the whole site.
    ========================================================= */
 :root {
   --bg: #fafafa;
@@ -189,7 +188,6 @@ img { max-width: 100%; display: block; }
   color: transparent;
   animation: letter-in 0.9s var(--ease) both;
 }
-.name .space { display: inline-block; width: 0.26em; }
 
 .tagline {
   max-width: 620px;
