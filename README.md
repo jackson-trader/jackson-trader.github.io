@@ -1,1 +1,0 @@
-# jackson-trader.github.io
